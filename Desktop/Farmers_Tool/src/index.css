@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Krishi Bhaiya AI Design System - Agriculture Theme */
+
+@layer base {
+  :root {
+    /* Agriculture Color Palette */
+    --background: 45 20% 98%;
+    --foreground: 30 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 30 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 15% 15%;
+
+    /* Primary: Deep Forest Green */
+    --primary: 120 60% 25%;
+    --primary-foreground: 0 0% 98%;
+    --primary-hover: 120 60% 20%;
+
+    /* Secondary: Golden Harvest */
+    --secondary: 45 85% 88%;
+    --secondary-foreground: 30 15% 15%;
+
+    /* Earth Tones */
+    --muted: 30 25% 92%;
+    --muted-foreground: 30 15% 45%;
+
+    --accent: 45 90% 75%;
+    --accent-foreground: 30 20% 20%;
+
+    /* Status Colors */
+    --success: 120 60% 50%;
+    --success-foreground: 0 0% 98%;
+    
+    --warning: 45 90% 60%;
+    --warning-foreground: 30 20% 20%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 30 25% 85%;
+    --input: 30 25% 85%;
+    --ring: 120 60% 25%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(120 60% 35%));
+    --gradient-sunrise: linear-gradient(135deg, hsl(45 90% 75%), hsl(45 85% 65%));
+    --gradient-earth: linear-gradient(180deg, hsl(var(--background)), hsl(30 25% 92%));
+    
+    /* Shadows */
+    --shadow-soft: 0 4px 6px -1px hsl(var(--primary) / 0.1);
+    --shadow-medium: 0 10px 15px -3px hsl(var(--primary) / 0.1);
+    --shadow-strong: 0 25px 50px -12px hsl(var(--primary) / 0.25);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 30 15% 8%;
+    --foreground: 45 20% 95%;
+
+    --card: 30 15% 12%;
+    --card-foreground: 45 20% 95%;
+
+    --popover: 30 15% 12%;
+    --popover-foreground: 45 20% 95%;
+
+    --primary: 120 60% 60%;
+    --primary-foreground: 30 15% 8%;
+    --primary-hover: 120 60% 55%;
+
+    --secondary: 30 20% 18%;
+    --secondary-foreground: 45 20% 95%;
+
+    --muted: 30 20% 15%;
+    --muted-foreground: 30 15% 65%;
+
+    --accent: 45 80% 70%;
+    --accent-foreground: 30 15% 8%;
+
+    --success: 120 60% 50%;
+    --success-foreground: 30 15% 8%;
+    
+    --warning: 45 90% 60%;
+    --warning-foreground: 30 15% 8%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 45 20% 95%;
+
+    --border: 30 20% 20%;
+    --input: 30 20% 20%;
+    --ring: 120 60% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Agriculture Theme Components */
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .gradient-sunrise {
+    background: var(--gradient-sunrise);
+  }
+  
+  .gradient-earth {
+    background: var(--gradient-earth);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+  
+  .shadow-strong {
+    box-shadow: var(--shadow-strong);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+}
